@@ -1,0 +1,504 @@
+{
+	"auto_complete":
+	{
+		"selected_items":
+		[
+			[
+				"s",
+				"session_destroy"
+			],
+			[
+				"bt",
+				"btn_deco"
+			],
+			[
+				"i",
+				"include"
+			],
+			[
+				"re",
+				"resulta"
+			],
+			[
+				"_s",
+				"$_SESSION\tSESSION['…']"
+			],
+			[
+				"ma",
+				"margin-left"
+			],
+			[
+				"ta",
+				"Tarifs"
+			],
+			[
+				"fo",
+				"foreach\tforeach …"
+			],
+			[
+				"he",
+				"header"
+			],
+			[
+				"sub",
+				"subject"
+			],
+			[
+				"r",
+				"resulta"
+			],
+			[
+				"co",
+				"col-md-4"
+			],
+			[
+				"li",
+				"link"
+			],
+			[
+				"e",
+				"email"
+			],
+			[
+				"iss",
+				"isset()"
+			],
+			[
+				"_",
+				"$_POST\tPOST['…']"
+			],
+			[
+				"pass",
+				"passwords"
+			],
+			[
+				"in",
+				"input"
+			],
+			[
+				"for",
+				"form-group"
+			],
+			[
+				"di",
+				"display"
+			],
+			[
+				"res",
+				"resulta"
+			],
+			[
+				"c",
+				"class"
+			],
+			[
+				"bo",
+				"border"
+			],
+			[
+				"a",
+				"text-align"
+			],
+			[
+				"SetT",
+				"SetTextColor"
+			],
+			[
+				"po",
+				"_POST"
+			],
+			[
+				"nu",
+				"num_fact"
+			],
+			[
+				"p",
+				"$_POST\tPOST['…']"
+			],
+			[
+				"req",
+				"require"
+			],
+			[
+				"S",
+				"SetFillColor"
+			],
+			[
+				"R",
+				"Rect"
+			],
+			[
+				"bor",
+				"border"
+			],
+			[
+				"pr",
+				"profilPic"
+			],
+			[
+				"f",
+				"function"
+			],
+			[
+				"pfo",
+				"profilFile"
+			],
+			[
+				"bl",
+				"black"
+			],
+			[
+				"b",
+				"border-radius"
+			],
+			[
+				"im",
+				"image"
+			],
+			[
+				"ali",
+				"align-items"
+			],
+			[
+				"resu",
+				"resulta"
+			],
+			[
+				"st",
+				"style"
+			],
+			[
+				"file_",
+				"file_get_contents"
+			],
+			[
+				"ba",
+				"background-color"
+			],
+			[
+				"box-s",
+				"box-sizing"
+			],
+			[
+				"pa",
+				"padding"
+			],
+			[
+				"prenom",
+				"prenom_m"
+			],
+			[
+				"pre",
+				"prenom_p"
+			],
+			[
+				"nom",
+				"nom_m"
+			],
+			[
+				"nom_",
+				"nom_p"
+			],
+			[
+				"n",
+				"nationnalite"
+			],
+			[
+				"D",
+				"DDN_urg"
+			],
+			[
+				"nbr",
+				"nbr_enf_p"
+			],
+			[
+				"na",
+				"nationalite_p"
+			],
+			[
+				"L",
+				"LDH_p"
+			],
+			[
+				"DD",
+				"DDN_urg"
+			],
+			[
+				"tel",
+				"tel_urg"
+			],
+			[
+				"pro",
+				"profession_urg"
+			],
+			[
+				"do",
+				"domicile"
+			],
+			[
+				"fon",
+				"font-family"
+			],
+			[
+				"base64",
+				"base64_encode()"
+			],
+			[
+				"ec",
+				"echo\techo \"…\""
+			],
+			[
+				"si",
+				"sai_photo"
+			],
+			[
+				"ce",
+				"cellspacing"
+			],
+			[
+				"h",
+				"h2"
+			],
+			[
+				"font",
+				"font-family"
+			],
+			[
+				"hed",
+				"header"
+			],
+			[
+				"cel",
+				"cellpadding"
+			],
+			[
+				"cell",
+				"cellspacing"
+			],
+			[
+				"pe",
+				"prenom"
+			],
+			[
+				"te",
+				"text-align"
+			],
+			[
+				"margin",
+				"margin-top\tproperty"
+			],
+			[
+				"col",
+				"color\tproperty"
+			]
+		]
+	},
+	"buffers":
+	[
+	],
+	"build_system": "",
+	"build_system_choices":
+	[
+	],
+	"build_varint": "",
+	"command_palette":
+	{
+		"height": 0.0,
+		"last_filter": "",
+		"selected_items":
+		[
+		],
+		"width": 0.0
+	},
+	"console":
+	{
+		"height": 0.0,
+		"history":
+		[
+		]
+	},
+	"distraction_free":
+	{
+		"menu_visible": true,
+		"show_minimap": false,
+		"show_open_files": false,
+		"show_tabs": false,
+		"side_bar_visible": false,
+		"status_bar_visible": false
+	},
+	"file_history":
+	[
+		"/C/wamp64/www/rouah/action_inx.php",
+		"/C/wamp64/www/rouah/action_conx.php",
+		"/C/wamp64/www/rouah/accueil.php",
+		"/C/wamp64/www/rouah/connexion.php",
+		"/C/wamp64/www/rouah/authentification.php",
+		"/C/wamp64/www/CIE/facture.php",
+		"/C/wamp64/www/gestion_stageaire/code.php",
+		"/C/wamp64/www/rouah/styles.css",
+		"/C/wamp64/www/rouah/tarifs.php",
+		"/C/wamp64/www/rouah/config.php",
+		"/C/wamp64/www/rouah/nouveau_password.php",
+		"/C/wamp64/www/rouah/recupere_password.php",
+		"/C/wamp64/www/CIE/test.php",
+		"/C/wamp64/www/rouah/style1.css",
+		"/C/wamp64/www/CIE/sendmail/sendmail.ini",
+		"/C/wamp64/www/CIE/sendmail/ReadMe.html",
+		"/C/wamp64/www/CIE/sendmail/ChangeLog.txt",
+		"/C/wamp64/www/CIE/sendmail/libeay32.dll",
+		"/C/wamp64/www/rouah/action_dx.php",
+		"/C/wamp64/www/rouah/db.sql",
+		"/C/wamp64/www/rouah/dg.php",
+		"/C/wamp64/www/session/Connexion.php",
+		"/C/wamp64/www/rouah/style.css",
+		"/C/wamp64/www/rouah/inscription.php",
+		"/C/wamp64/www/session/Menu.php",
+		"/C/wamp64/www/CIE/pdf.php",
+		"/C/wamp64/www/CIE/fpdf/fpdf.php",
+		"/C/wamp64/www/session/Crypto.php",
+		"/C/wamp64/www/session/Inscription.php",
+		"/C/wamp64/www/CIE/fpdf.php",
+		"/C/wamp64/www/gestion_stageaire/pdf.php",
+		"/C/wamp64/www/gestion_stageaire/style.css",
+		"/C/wamp64/www/gestion_stageaire/liste.php",
+		"/C/wamp64/www/gestion_stageaire/update.php",
+		"/C/wamp64/www/gestion_stageaire/index.php",
+		"/C/wamp64/www/gestion_stageaire/style1.css",
+		"/C/wamp64/www/projet_1/multimedia.php",
+		"/C/wamp64/www/gestion_stageaire/image.php",
+		"/C/wamp64/www/youtube/ajoute.php",
+		"/C/wamp64/www/youtube/index.php",
+		"/C/wamp64/www/projet_1/index.php",
+		"/C/wamp64/www/youtube/accueil.php",
+		"/C/wamp64/www/projet_1/liste.php",
+		"/C/wamp64/www/projet_1/ubdex.php",
+		"/C/wamp64/www/projet_1/index1.php",
+		"/C/Users/ouattara souui/OneDrive/Bureau/Projet stage/debut02.html",
+		"/C/Users/ouattara souui/OneDrive/Bureau/debut02.html"
+	],
+	"find":
+	{
+		"height": 29.0
+	},
+	"find_in_files":
+	{
+		"height": 0.0,
+		"where_history":
+		[
+		]
+	},
+	"find_state":
+	{
+		"case_sensitive": false,
+		"find_history":
+		[
+		],
+		"highlight": true,
+		"in_selection": false,
+		"preserve_case": false,
+		"regex": false,
+		"replace_history":
+		[
+		],
+		"reverse": false,
+		"scrollbar_highlights": true,
+		"show_context": true,
+		"use_buffer2": true,
+		"use_gitignore": true,
+		"whole_word": false,
+		"wrap": true
+	},
+	"groups":
+	[
+		{
+			"sheets":
+			[
+			]
+		}
+	],
+	"incremental_find":
+	{
+		"height": 29.0
+	},
+	"input":
+	{
+		"height": 40.0
+	},
+	"layout":
+	{
+		"cells":
+		[
+			[
+				0,
+				0,
+				1,
+				1
+			]
+		],
+		"cols":
+		[
+			0.0,
+			1.0
+		],
+		"rows":
+		[
+			0.0,
+			1.0
+		]
+	},
+	"menu_visible": true,
+	"output.find_results":
+	{
+		"height": 0.0,
+		"history":
+		[
+		]
+	},
+	"pinned_build_system": "",
+	"project": "authentification.sublime-project",
+	"replace":
+	{
+		"height": 54.0
+	},
+	"save_all_on_build": true,
+	"select_file":
+	{
+		"height": 0.0,
+		"last_filter": "",
+		"selected_items":
+		[
+		],
+		"width": 0.0
+	},
+	"select_project":
+	{
+		"height": 0.0,
+		"last_filter": "",
+		"selected_items":
+		[
+		],
+		"width": 0.0
+	},
+	"select_symbol":
+	{
+		"height": 0.0,
+		"last_filter": "",
+		"selected_items":
+		[
+		],
+		"width": 0.0
+	},
+	"selected_group": 0,
+	"settings":
+	{
+	},
+	"show_minimap": true,
+	"show_open_files": false,
+	"show_tabs": true,
+	"side_bar_visible": true,
+	"side_bar_width": 191.0,
+	"status_bar_visible": true,
+	"template_settings":
+	{
+	}
+}

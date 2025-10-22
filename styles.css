@@ -1,0 +1,83 @@
+/* style.css */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f9f9f9;
+  color: #333;
+}
+
+header {
+  /*background: linear-gradient(135deg, #00c896, #007f5f);*/
+  background:indianred ;
+  color: white;
+  padding: 2rem;
+  text-align: center;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+nav h1 {
+  font-size: 1.8rem;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1rem;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.cta {
+  background-color: white;
+  color: #007f5f;
+  padding: 0.5rem 1rem;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.hero {
+  margin-top: 2rem;
+}
+
+.features {
+  padding: 2rem;
+  text-align: center;
+}
+
+.features .grid {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.card {
+  background-color: white;
+  padding: 1rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  max-width: 250px;
+}
+
+footer {
+  background-color: indianred;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+}
+fieldset{
+  width: 100;
+  height: 100;
+  margin-left: 400px;
+}

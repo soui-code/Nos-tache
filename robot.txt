@@ -1,0 +1,7 @@
+User-agent : *
+Disallow: / 
+sitemap: http://localhost/Rouah/sitemap.xml
+
+#Une fois en ligne
+#User-agent : *
+#Allow: /
